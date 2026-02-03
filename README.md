@@ -25,7 +25,7 @@ Install the test dependency and run the test suite:
 
 ```bash
 pip3 install -r requirements.txt
-python3 -m pytest -q
+python3 -m pytest -v
 ```
 
 ## Continuous Integration
